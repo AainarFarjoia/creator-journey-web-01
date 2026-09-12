@@ -27,7 +27,7 @@ Built entirely with **HTML, CSS, and Vanilla JavaScript** — with no frameworks
 ## 🖥️ Live Preview
 
 ```
-https://yourusername.github.io/nischay-journey/
+https://aainarfarjoia.github.io/02-creator-journey-concept/
 ```
 
 ---
