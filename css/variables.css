@@ -1,0 +1,56 @@
+:root {
+    /* Colors  */
+    --color-bg: #090909;
+    --color-bg-secondary: #111111;
+    --color-card: #171717;
+    --color-red: #FF2E2E;
+    --color-orange: #FF8A3D;
+    --color-gold: #E8B65A;
+    --color-white: #FFFFFF;
+    --color-gray: #B4B4B4;
+    --color-gray-dim: #6E6E6E;
+    --color-border: rgba(255, 255, 255, 0.1);
+
+    /* Typography */
+    --font-display: 'Playfair Display', 'Georgia', serif;
+    --font-body: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    --font-mono: 'Space Mono', 'SF Mono', monospace;
+
+    --fs-hero: clamp(2.75rem, 7.5vw, 7rem);
+    --fs-h1: clamp(2.25rem, 5vw, 4.25rem);
+    --fs-h2: clamp(1.75rem, 3.5vw, 3rem);
+    --fs-h3: clamp(1.25rem, 2.2vw, 1.75rem);
+    --fs-body-lg: clamp(1.05rem, 1.4vw, 1.35rem);
+    --fs-body: 1rem;
+    --fs-small: 0.85rem;
+    --fs-label: 0.75rem;
+
+    /*  Spacing */
+    --space-sm: 1rem;
+    --space-md: 2rem;
+    --space-lg: 4rem;
+    --space-xl: 8rem;
+    --space-2xl: 12rem;
+
+    /* Layout */
+    --container-width: 1240px;
+    --container-padding: clamp(1.5rem, 5vw, 4rem);
+    --radius-md: 14px;
+    --radius-lg: 24px;
+
+    /*  Motion */
+    --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+    --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+    --dur-fast: 0.3s;
+    --dur-med: 0.7s;
+    --dur-slow: 1.2s;
+
+    /* Shadow  */
+    --shadow-card: 0 20px 60px -20px rgba(0, 0, 0, 0.7);
+    --shadow-orange-glow: 0 0 40px rgba(255, 138, 61, 0.25);
+    --shadow-gold-glow: 0 0 40px rgba(232, 182, 90, 0.25);
+
+    --z-preloader: 1000;
+    --z-nav: 500;
+    --z-lightbox: 900;
+}
